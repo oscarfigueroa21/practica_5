@@ -25,4 +25,4 @@ RUTA_DATOS_PREPARADOS = DIR_DATOS_PROCESADOS / "consumo_preparado.parquet"
 
 RUTA_TRANSACCIONES= BASE_DIR / "src" / "models" / "transacciones.py"
 RUTA_INPUT_REGLAS = DIR_DATOS_PROCESADOS / "input_reglas_asociacion.csv"
-
+RUTA_REGLAS_ASOCIACION = DIR_DATOS_PROCESADOS / "reglas_asociacion.csv"
